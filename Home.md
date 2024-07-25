@@ -6,6 +6,23 @@ This GitHub repository contains the essential data, releases and instructions fo
 
 Coming soon... 
 
+## Important Links 
+
+* GitHub Repository. This repository will contain all documentation, guidelines, issues and final data produced during research: https://github.com/ChiaraPalladino/furesearch
+* Management page. This page allows to track progress on specific projects: https://github.com/users/ChiaraPalladino/projects/6
+* Issues. On this page, you post any questions, problems, issues that you encounter in the context of specific tasks or just occasionally. https://github.com/ChiaraPalladino/furesearch/issues 
+
+## Essential Tasks 
+
+* At the end of each week, mark your week or task as "done" in the FU Research Project Management page (https://github.com/users/ChiaraPalladino/projects/6), with additional comments to report on the status of what you did, or questions/issues. **This is very important!! Do not forget to do this**
+* As you go, make sure to document your choices and open questions in the relevant documentation and guidelines files that are available in your personal folder. **This is very important!! Do not forget to do this**
+* For questions, issues and bugs use the Issues page: https://github.com/ChiaraPalladino/furesearch/issues
+* At the end of the research period, you will export your data and upload it on GitHub in your project folder. 
+
+## Tutorials and instructions 
+
+coming soon... 
+
 ## Useful Resources
 
 * Scary DH-words Vademecum: [a short glossary of the most frequently used words in Digital Humanities](https://github.com/ChiaraPalladino/TuftsDCC/wiki/DH-words-vademecum)
