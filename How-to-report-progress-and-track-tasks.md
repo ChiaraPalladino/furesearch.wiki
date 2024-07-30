@@ -1,7 +1,7 @@
 In this guide, you will find instructions on how to track tasks and give status reports on your research. 
 
 **Why do you have to learn all this?**
-Your projects are supervised, but that doesn't mean I check on you every single day. This is a way to make you accountable of your progress, but also for me to check on how you are doing. 
+Your projects are supervised, but that doesn't mean I check on you every single day. This is a way to make you accountable of your progress, but also for me to check on how you are doing.   
 **What if you have a problem or a question?**
 If a matter is urgent, **you need to open an issue and tag me in it**. Otherwise I won't get notified and it won't get solved fast.  
  
