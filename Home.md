@@ -4,7 +4,10 @@ This GitHub repository contains the essential data, releases and instructions fo
 
 ## Current projects 
 
-Coming soon... 
+* Sentiment Analysis: creation of SA datasets for ancient Greek and Latin literary works. 
+* Geoannotation: creation of geoannotated data, Named Entities annotations, and visualizations for ancient Greek and Latin literary works.
+* Translation alignment: creation of word-by-word alignments of ancient Greek and Latin literary works with modern translations, using Ugarit (https://ugarit.ialigner.com/).
+* Manuscript transcription: transcription of early modern books or manuscripts using Transkribus. This folder is mainly dedicated to the Digital Camerarius Project. 
 
 ## Important Links 
 
@@ -18,10 +21,6 @@ Coming soon...
 * As you go, make sure to document your choices and open questions in the relevant documentation and guidelines files that are available in your personal folder. **This is very important!! Do not forget to do this**
 * For questions, issues and bugs use the Issues page: https://github.com/ChiaraPalladino/furesearch/issues
 * At the end of the research period, you will export your data and upload it on GitHub in your project folder. 
-
-## Tutorials and instructions 
-
-coming soon... 
 
 ## Useful Resources
 
