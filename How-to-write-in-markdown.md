@@ -2,7 +2,8 @@
 
 These are the very simple instructions you need to change existing text documents on GitHub.   
 
-There are only a few things you will really really need: Go to the menu bar of this file and click on "Code" to find out what they are. 
+There are only a few things you will really really need: Go to the menu bar of this file and click on "Edit" to find out what they actually look like. You can always click on "Preview" to see the pretty view. 
+ 
 <img width="760" alt="image" src="https://github.com/ChiaraPalladino/furesearch/assets/15249889/c7b80330-abe6-44da-9b75-2ff9d8a35191">
 
 
